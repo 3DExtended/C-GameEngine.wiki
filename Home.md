@@ -10,11 +10,41 @@ A helper class which symbols the a char from a font file
             
 A rect providing info about a 2D-position and width and height either in pixels or in screen location (-1 to 1 on the x- and y-axis)
         
+### Fields
+
+#### height
+The height of this rect.
+#### width
+The width of this rect
+#### y
+the Y value of this rect
+#### x
+The X value of this rect
 ### Methods
 
 
+#### MouseInRect(System.Int32,System.Int32)
+Note that the mouse position has to be in the right coordinate system. (See toPixels() and fromPixels())
+Returns true if the specified mouse position is inside the rect.
+> ##### Parameters
+> **mouseX:** The X-Coordinat of the mouse position
+
+> **mouseY:** The Y-Coordinat of the mouse position
+
+> ##### Return value
+> True if the passed mouse position is inside the rect, else false.
+
+#### MouseInRect(glm.vec<0x2,System.Single,0x0>)
+Note that the mouse position has to be in the right coordinate system. (See toPixels() and fromPixels())
+Returns true if the specified mouse position is inside the rect.
+> ##### Parameters
+> **mousePos:** The mouse position
+
+> ##### Return value
+> True if the passed mouse position is inside the rect, else false.
+
 #### fromPixels
-converts this rect from pixel coords into screen coords based on the current display dimensions
+Converts this rect from Pixel-Coordinats into Screen-Coordinats based on the current display dimensions
 
 #### toPixels
 Converts this rect from Screen-Coordinats into Pixel-Coordinats based on the current display dimensions
