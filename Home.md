@@ -71,7 +71,7 @@ Creates a new Rect where every component (x, y, width, height) is initialized wi
 This class is a wrapper for using textures. The implementation supports only "*.png" files. Use the SetActivationSlot(...) to set which texture slot you wanna use (GL_TEXTUREi, where i ranges from 0 to (GL_MAX_COMBINED_TEXTURE_IMAGE_UNITS - 1)).
             
                 
-```
+```cpp
 
 ... //e.g. load texture 
 {
@@ -161,7 +161,7 @@ This method is used to assign a component to the GameObject. Note that you have 
 > ##### Example
 > 
                 
-```
+```cpp
 
 Component *comp = new RotateObjectComponent();
 gameObject->AddComponent(comp);
