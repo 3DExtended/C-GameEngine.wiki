@@ -92,7 +92,7 @@ The method used to bind this object. Has to be implemented!
             
 A gameobject is a object in the scene. It is used as a collection of components with some additional funcionallity: Each GameObject has a transform component which is used to store the position, the rotation and the scale of that object. GameObjects are also used to handle a parent-child relation of objects (for example useful to make a player object with different attatchments).
             
-Note that not every GameObject has to be visible and support some kind of renderer. It can also be used to create handlers or some other singletons.
+Note that not every GameObject has to be visible and support some kind of render. It can also be used to create handlers or some other singletons.
         
 ### Fields
 
@@ -100,6 +100,28 @@ Note that not every GameObject has to be visible and support some kind of render
 The Transform component is assigned to each GameObject to store position scale and rotation. Note that the Parent-Child-relation has impact on the calculations taking place in the transform instance.
 ### Methods
 
+
+#### AddChild(ENGINE.GameObject*)
+Adds a child to this gameObject
+> ##### Parameters
+> **obj:** The new child
+
+
+#### SetParent(ENGINE.GameObject*)
+Sets the parent for this gameObject
+> ##### Parameters
+> **obj:** the parent for this object
+
+
+#### GetChilds
+This returns a list of all child gameobjects that are assigned to this gameObject.
+> ##### Return value
+> A list of all childs, or an empty list
+
+#### GetParent
+This function returns the parent if existing. If not existing, this returns nullptr.
+> ##### Return value
+> The parent gameObject if existing, else nullptr
 
 #### AddComponent(ENGINE.Component*)
 This method is used to assign a component to the GameObject. Note that you have to create a lasting component (using the 'new' macro).
