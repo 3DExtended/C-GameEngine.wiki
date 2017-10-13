@@ -34,7 +34,7 @@ creates a new rect with given parameters
 
 
 #### Constructor
-a new rect with every info = 0.0f
+Creates a new Rect where every component (x, y, width, height) is initialized with 0.
 
 ## Texture
             
