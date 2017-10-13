@@ -17,7 +17,7 @@ A rect providing info about a 2D-position and width and height either in pixels 
 converts this rect from pixel coords into screen coords based on the current display dimensions
 
 #### toPixels
-converts this rect from screencoords into pixel coords based on the current display dimensions
+Converts this rect from Screen-Coordinats into Pixel-Coordinats based on the current display dimensions
 
 #### Constructor
 creates a new rect with given parameters
