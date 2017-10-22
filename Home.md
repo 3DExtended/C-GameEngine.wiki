@@ -3,8 +3,232 @@
 
 ## GUI.FontHandler.Character
             
-A helper class which symbols the a char from a font file
+A helper class which symbols a character from a font file
         
+### Methods
+
+
+#### getxAdvance
+Getter for the xAdvance attribute
+> ##### Return value
+> The xAdvance
+
+#### getsizeY
+Getter for the sizeY attribute
+> ##### Return value
+> The sizeY
+
+#### getsizeX
+Getter for the sizeX attribute
+> ##### Return value
+> The sizeX
+
+#### getyOffset
+Getter for the yOffset attribute
+> ##### Return value
+> The yOffset
+
+#### getxOffset
+Getter for the xOffset attribute
+> ##### Return value
+> The xOffset
+
+#### getyTextureCoord
+Getter for the yTextureCoord attribute
+> ##### Return value
+> The yTextureCoord
+
+#### getxTextureCoord
+Getter for the xTextureCoord attribute
+> ##### Return value
+> The xTextureCoord
+
+#### getID
+Getter for the ID attribute
+> ##### Return value
+> The ID
+
+#### Constructor
+A constructor that creates a character instance with its specified attributes
+> ##### Parameters
+> **id:** The id of this char (normally ascii representation of char)
+
+> **xTextureCoord:** X component of the upper left corner of this char on its font-texture
+
+> **yTextureCoord:** Y component of the upper left corner of this char on its font-texture
+
+> **xOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the x-offset
+
+> **yOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the y-offset
+
+> **sizeX:** The width of this character
+
+> **sizeY:** The height of this character
+
+> **xAdvance:** Which offset receives the virtual cursor after writing this letter
+
+
+#### Constructor
+Default constructor.
+
+## GUI.FontHandler
+            
+This class is used to represent one font on the screen. It handles the render call that renders every text element on the screen and also is able to return a Text object to represent one text. This class is implemented using the singleton pattern.
+        
+### Methods
+
+
+#### Character.getxAdvance
+Getter for the xAdvance attribute
+> ##### Return value
+> The xAdvance
+
+#### Character.getsizeY
+Getter for the sizeY attribute
+> ##### Return value
+> The sizeY
+
+#### Character.getsizeX
+Getter for the sizeX attribute
+> ##### Return value
+> The sizeX
+
+#### Character.getyOffset
+Getter for the yOffset attribute
+> ##### Return value
+> The yOffset
+
+#### Character.getxOffset
+Getter for the xOffset attribute
+> ##### Return value
+> The xOffset
+
+#### Character.getyTextureCoord
+Getter for the yTextureCoord attribute
+> ##### Return value
+> The yTextureCoord
+
+#### Character.getxTextureCoord
+Getter for the xTextureCoord attribute
+> ##### Return value
+> The xTextureCoord
+
+#### Character.getID
+Getter for the ID attribute
+> ##### Return value
+> The ID
+
+#### Constructor
+A constructor that creates a character instance with its specified attributes
+> ##### Parameters
+> **id:** The id of this char (normally ascii representation of char)
+
+> **xTextureCoord:** X component of the upper left corner of this char on its font-texture
+
+> **yTextureCoord:** Y component of the upper left corner of this char on its font-texture
+
+> **xOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the x-offset
+
+> **yOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the y-offset
+
+> **sizeX:** The width of this character
+
+> **sizeY:** The height of this character
+
+> **xAdvance:** Which offset receives the virtual cursor after writing this letter
+
+
+#### Constructor
+Default constructor.
+
+#### RenderAllFonts
+This call renders every font stored in the "fonts" vector
+
+#### AddText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>,System.Single)
+This method creates a new text by specifying a std::string and the depth of the text.
+> ##### Parameters
+> **str:** The text you want to add to the render list
+
+> **depth:** The depth for the new text
+
+> ##### Return value
+> The Text handler for that str and font-shader combination symbolized with this class
+
+#### AddText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
+This method creates a new text by specifying a std::string.
+> ##### Parameters
+> **str:** The text you want to add to the render list
+
+> ##### Return value
+> The Text handler for that str and font-shader combination symbolized with this class
+
+#### GetFontHandler(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>!System.Runtime.CompilerServices.IsConst,std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>!System.Runtime.CompilerServices.IsConst)
+The singleton getter of this class. This call is used to get the fonthandler used for a specified font (by fontfiles and shader)
+> ##### Parameters
+> **pathToFontFiles:** This call expects to find an .png image containing the letters and also the .fnt file which holds detailed information about each char on that image
+
+> **shaderPath:** The path to the shader files used for rendering text
+
+> ##### Return value
+> A pointer to the FontHandler used to render texts in this font-shader combination
+
+#### Dispose
+The deconstructor of this class deletes all text components since they are not valid without their renderer
+
+## GUI.Text
+            
+This class is used to handle text on screen. In particular this class is a wrapper to a std::string instance which is than rendered to the screen. Note that this class does not have a public constructor since it has to be initialized using a FontHandler instance.
+        
+### Methods
+
+
+#### Constructor
+The constructor of this class. You need to pass the string you want to get rendered and an valid instance of a FontHandler to indicate the font the text gets rendered in.
+> ##### Parameters
+> **text:** The string that gets represented
+
+> **fontHandler:** The font handler that creates this text element
+
+
+#### Dispose
+The deconstructor for this class. Destroys a text component.
+
+#### op_LessThan(ENGINE.GUI.Text!System.Runtime.CompilerServices.IsConst*!System.Runtime.CompilerServices.IsImplicitlyDereferenced)
+This operator is used to order the text elements by their depth. The text instance with the smaller depth value wins this comparison.
+> ##### Parameters
+> **b:** The text you want to compare against
+
+> ##### Return value
+> True, if the left text element has a smaller depth value. Else false
+
+#### SetTextsize(System.Single)
+Note that the pixel size can vary from screen to screen
+This sets the textsize using pixels.
+> ##### Parameters
+> **size:** The new text size
+
+
+#### GetDepth
+This returns the current depth for this item (See also SetDepth for more detail).
+> ##### Return value
+> returns the current depth
+
+#### SetDepth(System.Single)
+The depth of this component is used to move a text before or behind another GUI item.
+> ##### Parameters
+> **val:** The new depth for this instance
+
+
+#### GetString
+This methode returns the string represented by this class
+> ##### Return value
+> The string used in this class
+
+#### AppendText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
+This methods adds a string ("appendText") to the string of this class-instance
+> ##### Parameters
+> **appendText:** The text you want to append
+
 
 ## UTIL.Rect
             
@@ -105,6 +329,26 @@ The constructor loads the image and pushes it to the GPU. Supported file extensi
 > **path:** Path to file (including file extension).
 
 
+## Renderer
+            
+This class is used to Render a specified model with a given shader.
+            
+Note that neither the Model nor the Shader can be used without this class and get rendered.
+        
+### Methods
+
+
+#### Render
+This function renders the model using the specified shader to the current context.
+
+#### Constructor
+Creates a new Renderer for a passed shader and a given model.
+> ##### Parameters
+> **shaderName:** The path to the shader
+
+> **model:** A pointer to the model you wanna render
+
+
 ## UTIL.AutoUnbind
             
 This class is a wrapper for using the scopewatch. The essential idea is to have a macro (Bind(...)) which can be used to bind a child of this class and gets unbound automatically.
@@ -178,6 +422,52 @@ This creates a new GameObject with a specified name.
 #### Constructor
 Note that it is strongly advised to create a GameObject using the Instantiate() method offered by the Scene or the component class.
 This creates a new GameObject with the empty string as name.
+
+## Transform
+            
+This class is a part of each GameObject which stores rotation position and a three dimensional scale value for the object. It also provides a methods for creating (for the rendering of the object) the model matrix.
+        
+### Fields
+
+#### scale
+The scale value of the Transform and the corresponding GameObject
+#### rotation
+The rotation of the Transform and the corresponding GameObject
+#### position
+The position of the Transform and the corresponding GameObject
+### Methods
+
+
+#### GetPosMatrix
+This method returns a matrix that positions the object using this Transform
+> ##### Return value
+> The position matrix
+
+#### GetRotationMatrix
+This method returns a matrix that rotates the object using this Transform
+> ##### Return value
+> The rotation matrix
+
+#### GetScaleMatrix
+This method returns a matrix that scales the object using this Transform
+> ##### Return value
+> The scale matrix
+
+#### GetModelMatrix
+This method returns a model matrix for this transform object. Therefore the position matrix the rotation matrix and the scale matrix is multiplied. The parent transform is used to calculate this matrix (if and only if existing).
+> ##### Return value
+> Model matrix (with parent transform)
+
+#### Constructor
+Note that this class can be used without a GameObject but will in this case not be used in the scene.
+This creates a new Transform object where position and rotation can be specified (by default they are 0). This constructor can also be used with a specified scale value (which by default is 1).
+> ##### Parameters
+> **pos:** The three dimensional position of the object
+
+> **rot:** The three dimensional rotation of the object
+
+> **scale:** The three dimensional scale of the object
+
 
 ## Component
             
