@@ -51,22 +51,46 @@ Getter for the ID attribute
 #### Constructor
 A constructor that creates a character instance with its specified attributes
 > ##### Parameters
-> **id:** The id of this char (normally ascii representation of char)
+> **):** 
+    The id of this char (normally ascii representation of char)
+      
 
-> **xTextureCoord:** X component of the upper left corner of this char on its font-texture
+    
+> **):** 
+    X component of the upper left corner of this char on its font-texture
+      
 
-> **yTextureCoord:** Y component of the upper left corner of this char on its font-texture
+    
+> **):** 
+    Y component of the upper left corner of this char on its font-texture
+      
 
-> **xOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the x-offset
+    
+> **):** 
+    A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the x-offset
+      
 
-> **yOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the y-offset
+    
+> **):** 
+    A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the y-offset
+      
 
-> **sizeX:** The width of this character
+    
+> **):** 
+    The width of this character
+      
 
-> **sizeY:** The height of this character
+    
+> **):** 
+    The height of this character
+      
 
-> **xAdvance:** Which offset receives the virtual cursor after writing this letter
+    
+> **):** 
+    Which offset receives the virtual cursor after writing this letter
+      
 
+    
 
 #### Constructor
 Default constructor.
@@ -121,22 +145,46 @@ Getter for the ID attribute
 #### Constructor
 A constructor that creates a character instance with its specified attributes
 > ##### Parameters
-> **id:** The id of this char (normally ascii representation of char)
+> **):** 
+    The id of this char (normally ascii representation of char)
+      
 
-> **xTextureCoord:** X component of the upper left corner of this char on its font-texture
+    
+> **):** 
+    X component of the upper left corner of this char on its font-texture
+      
 
-> **yTextureCoord:** Y component of the upper left corner of this char on its font-texture
+    
+> **):** 
+    Y component of the upper left corner of this char on its font-texture
+      
 
-> **xOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the x-offset
+    
+> **):** 
+    A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the x-offset
+      
 
-> **yOffset:** A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the y-offset
+    
+> **):** 
+    A virtual cursor will be used. This value specifies where to locate this chars vertex depending on the y-offset
+      
 
-> **sizeX:** The width of this character
+    
+> **):** 
+    The width of this character
+      
 
-> **sizeY:** The height of this character
+    
+> **):** 
+    The height of this character
+      
 
-> **xAdvance:** Which offset receives the virtual cursor after writing this letter
+    
+> **):** 
+    Which offset receives the virtual cursor after writing this letter
+      
 
+    
 
 #### Constructor
 Default constructor.
@@ -147,28 +195,43 @@ This call renders every font stored in the "fonts" vector
 #### AddText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>,System.Single)
 This method creates a new text by specifying a std::string and the depth of the text.
 > ##### Parameters
-> **str:** The text you want to add to the render list
+> **):** 
+    The text you want to add to the render list
+      
 
-> **depth:** The depth for the new text
+    
+> **):** 
+    The depth for the new text
+      
 
+    
 > ##### Return value
 > The Text handler for that str and font-shader combination symbolized with this class
 
 #### AddText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
 This method creates a new text by specifying a std::string.
 > ##### Parameters
-> **str:** The text you want to add to the render list
+> **):** 
+    The text you want to add to the render list
+      
 
+    
 > ##### Return value
 > The Text handler for that str and font-shader combination symbolized with this class
 
 #### GetFontHandler(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>!System.Runtime.CompilerServices.IsConst,std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>!System.Runtime.CompilerServices.IsConst)
 The singleton getter of this class. This call is used to get the fonthandler used for a specified font (by fontfiles and shader)
 > ##### Parameters
-> **pathToFontFiles:** This call expects to find an .png image containing the letters and also the .fnt file which holds detailed information about each char on that image
+> **):** 
+    This call expects to find an .png image containing the letters and also the .fnt file which holds detailed information about each char on that image
+      
 
-> **shaderPath:** The path to the shader files used for rendering text
+    
+> **):** 
+    The path to the shader files used for rendering text
+      
 
+    
 > ##### Return value
 > A pointer to the FontHandler used to render texts in this font-shader combination
 
@@ -185,10 +248,16 @@ This class is used to handle text on screen. In particular this class is a wrapp
 #### Constructor
 The constructor of this class. You need to pass the string you want to get rendered and an valid instance of a FontHandler to indicate the font the text gets rendered in.
 > ##### Parameters
-> **text:** The string that gets represented
+> **):** 
+    The string that gets represented
+      
 
-> **fontHandler:** The font handler that creates this text element
+    
+> **):** 
+    The font handler that creates this text element
+      
 
+    
 
 #### Dispose
 The deconstructor for this class. Destroys a text component.
@@ -196,8 +265,11 @@ The deconstructor for this class. Destroys a text component.
 #### op_LessThan(ENGINE.GUI.Text!System.Runtime.CompilerServices.IsConst*!System.Runtime.CompilerServices.IsImplicitlyDereferenced)
 This operator is used to order the text elements by their depth. The text instance with the smaller depth value wins this comparison.
 > ##### Parameters
-> **b:** The text you want to compare against
+> **):** 
+    The text you want to compare against
+      
 
+    
 > ##### Return value
 > True, if the left text element has a smaller depth value. Else false
 
@@ -205,8 +277,11 @@ This operator is used to order the text elements by their depth. The text instan
 Note that the pixel size can vary from screen to screen
 This sets the textsize using pixels.
 > ##### Parameters
-> **size:** The new text size
+> **):** 
+    The new text size
+      
 
+    
 
 #### GetDepth
 This returns the current depth for this item (See also SetDepth for more detail).
@@ -216,8 +291,11 @@ This returns the current depth for this item (See also SetDepth for more detail)
 #### SetDepth(System.Single)
 The depth of this component is used to move a text before or behind another GUI item.
 > ##### Parameters
-> **val:** The new depth for this instance
+> **):** 
+    The new depth for this instance
+      
 
+    
 
 #### GetString
 This methode returns the string represented by this class
@@ -227,8 +305,11 @@ This methode returns the string represented by this class
 #### AppendText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
 This methods adds a string ("appendText") to the string of this class-instance
 > ##### Parameters
-> **appendText:** The text you want to append
+> **):** 
+    The text you want to append
+      
 
+    
 
 ## UTIL.Rect
             
@@ -251,10 +332,16 @@ The X value of this rect
 Note that the mouse position has to be in the right coordinate system. (See toPixels() and fromPixels())
 Returns true if the specified mouse position is inside the rect.
 > ##### Parameters
-> **mouseX:** The X-Coordinat of the mouse position
+> **):** 
+    The X-Coordinat of the mouse position
+      
 
-> **mouseY:** The Y-Coordinat of the mouse position
+    
+> **):** 
+    The Y-Coordinat of the mouse position
+      
 
+    
 > ##### Return value
 > True if the passed mouse position is inside the rect, else false.
 
@@ -262,8 +349,11 @@ Returns true if the specified mouse position is inside the rect.
 Note that the mouse position has to be in the right coordinate system. (See toPixels() and fromPixels())
 Returns true if the specified mouse position is inside the rect.
 > ##### Parameters
-> **mousePos:** The mouse position
+> **):** 
+    The mouse position
+      
 
+    
 > ##### Return value
 > True if the passed mouse position is inside the rect, else false.
 
@@ -276,16 +366,31 @@ Converts this rect from Screen-Coordinats into Pixel-Coordinats based on the cur
 #### Constructor
 creates a new rect with given parameters
 > ##### Parameters
-> **x:** the x position
+> **):** 
+    the x position
+      
 
-> **y:** the y position
+    
+> **):** 
+    the y position
+      
 
-> **width:** the width for the rect
+    
+> **):** 
+    the width for the rect
+      
 
-> **height:** the height for the rect
+    
+> **):** 
+    the height for the rect
+      
 
-> **inScreenCoords:** are the passed values in a coord system from -1 to 1
+    
+> **):** 
+    are the passed values in a coord system from -1 to 1
+      
 
+    
 
 #### Constructor
 Creates a new Rect where every component (x, y, width, height) is initialized with 0.
@@ -320,14 +425,20 @@ Used to bind the texture (using the BIND(...) macro defined in the AutoUnbind he
 #### SetActivationSlot(System.UInt32)
 This method sets the slot where the texture is bound to. Valid input-range: GL_TEXTUREi, where i ranges from 0 to (GL_MAX_COMBINED_TEXTURE_IMAGE_UNITS - 1)
 > ##### Parameters
-> **value:** The slot you want to use.
+> **):** 
+    The slot you want to use.
+      
 
+    
 
 #### Constructor
 The constructor loads the image and pushes it to the GPU. Supported file extensions: .png
 > ##### Parameters
-> **path:** Path to file (including file extension).
+> **):** 
+    Path to file (including file extension).
+      
 
+    
 
 ## Renderer
             
@@ -344,10 +455,16 @@ This function renders the model using the specified shader to the current contex
 #### Constructor
 Creates a new Renderer for a passed shader and a given model.
 > ##### Parameters
-> **shaderName:** The path to the shader
+> **):** 
+    The path to the shader
+      
 
-> **model:** A pointer to the model you wanna render
+    
+> **):** 
+    A pointer to the model you wanna render
+      
 
+    
 
 ## UTIL.AutoUnbind
             
@@ -378,14 +495,20 @@ The Transform component is assigned to each GameObject to store position scale a
 #### AddChild(ENGINE.GameObject*)
 Adds a child to this gameObject
 > ##### Parameters
-> **obj:** The new child
+> **):** 
+    The new child
+      
 
+    
 
 #### SetParent(ENGINE.GameObject*)
 Sets the parent for this gameObject
 > ##### Parameters
-> **obj:** the parent for this object
+> **):** 
+    the parent for this object
+      
 
+    
 
 #### GetChilds
 This returns a list of all child gameobjects that are assigned to this gameObject.
@@ -400,8 +523,11 @@ This function returns the parent if existing. If not existing, this returns null
 #### AddComponent(ENGINE.Component*)
 This method is used to assign a component to the GameObject. Note that you have to create a lasting component (using the 'new' macro).
 > ##### Parameters
-> **comp:** The component you want to add.
+> **):** 
+    The component you want to add.
+      
 
+    
 > ##### Example
 > 
                 
@@ -416,8 +542,11 @@ gameObject->AddComponent(comp);
 Note that it is strongly advised to create a GameObject using the Instantiate() method offered by the Scene or the component class.
 This creates a new GameObject with a specified name.
 > ##### Parameters
-> **name:** The name of the new GameObject
+> **):** 
+    The name of the new GameObject
+      
 
+    
 
 #### Constructor
 Note that it is strongly advised to create a GameObject using the Instantiate() method offered by the Scene or the component class.
@@ -462,12 +591,21 @@ This method returns a model matrix for this transform object. Therefore the posi
 Note that this class can be used without a GameObject but will in this case not be used in the scene.
 This creates a new Transform object where position and rotation can be specified (by default they are 0). This constructor can also be used with a specified scale value (which by default is 1).
 > ##### Parameters
-> **pos:** The three dimensional position of the object
+> **):** 
+    The three dimensional position of the object
+      
 
-> **rot:** The three dimensional rotation of the object
+    
+> **):** 
+    The three dimensional rotation of the object
+      
 
-> **scale:** The three dimensional scale of the object
+    
+> **):** 
+    The three dimensional scale of the object
+      
 
+    
 
 ## Component
             
@@ -497,22 +635,34 @@ This function is called in the following frame after the component was created. 
 #### SetMousePosition(System.Int32,System.Int32)
 Sets the mouse position relative to the window. Note that the mouse position can be set when the mouse is not showing.
 > ##### Parameters
-> **x:** The target mouse position on the X-Axis in pixel.
+> **):** 
+    The target mouse position on the X-Axis in pixel.
+      
 
-> **y:** The target mouse position on the Y-Axis in pixel.
+    
+> **):** 
+    The target mouse position on the Y-Axis in pixel.
+      
 
+    
 
 #### ShowMouse(System.Boolean)
 Can be used to en-/disable the mouse pointer while the mouse is hovering over the window opened by the Game-Engine.
 > ##### Parameters
-> **showMouse:** If true the mouse is shown, if false it is not.
+> **):** 
+    If true the mouse is shown, if false it is not.
+      
 
+    
 
 #### Instantiate(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
 Creates a new gameObject with a specified name. This GameObject is introduced to the current scene.
 > ##### Parameters
-> **name:** The name for the new GameObject
+> **std::string):** 
+    The name for the new GameObject
+      
 
+    
 > ##### Return value
 > A pointer to the empty gameObject with the name.
 
