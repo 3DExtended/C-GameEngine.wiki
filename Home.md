@@ -8,42 +8,42 @@ A helper class which symbols a character from a font file
 ### Methods
 
 
-#### getxAdvance
+#### GetxAdvance
 Getter for the xAdvance attribute
 > ##### Return value
 > The xAdvance
 
-#### getsizeY
+#### GetsizeY
 Getter for the sizeY attribute
 > ##### Return value
 > The sizeY
 
-#### getsizeX
+#### GetsizeX
 Getter for the sizeX attribute
 > ##### Return value
 > The sizeX
 
-#### getyOffset
+#### GetyOffset
 Getter for the yOffset attribute
 > ##### Return value
 > The yOffset
 
-#### getxOffset
+#### GetxOffset
 Getter for the xOffset attribute
 > ##### Return value
 > The xOffset
 
-#### getyTextureCoord
+#### GetyTextureCoord
 Getter for the yTextureCoord attribute
 > ##### Return value
 > The yTextureCoord
 
-#### getxTextureCoord
+#### GetxTextureCoord
 Getter for the xTextureCoord attribute
 > ##### Return value
 > The xTextureCoord
 
-#### getID
+#### GetID
 Getter for the ID attribute
 > ##### Return value
 > The ID
@@ -86,42 +86,42 @@ This class is used to represent one font on the screen. It handles the render ca
 ### Methods
 
 
-#### Character.getxAdvance
+#### Character.GetxAdvance
 Getter for the xAdvance attribute
 > ##### Return value
 > The xAdvance
 
-#### Character.getsizeY
+#### Character.GetsizeY
 Getter for the sizeY attribute
 > ##### Return value
 > The sizeY
 
-#### Character.getsizeX
+#### Character.GetsizeX
 Getter for the sizeX attribute
 > ##### Return value
 > The sizeX
 
-#### Character.getyOffset
+#### Character.GetyOffset
 Getter for the yOffset attribute
 > ##### Return value
 > The yOffset
 
-#### Character.getxOffset
+#### Character.GetxOffset
 Getter for the xOffset attribute
 > ##### Return value
 > The xOffset
 
-#### Character.getyTextureCoord
+#### Character.GetyTextureCoord
 Getter for the yTextureCoord attribute
 > ##### Return value
 > The yTextureCoord
 
-#### Character.getxTextureCoord
+#### Character.GetxTextureCoord
 Getter for the xTextureCoord attribute
 > ##### Return value
 > The xTextureCoord
 
-#### Character.getID
+#### Character.GetID
 Getter for the ID attribute
 > ##### Return value
 > The ID
