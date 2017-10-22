@@ -8,42 +8,42 @@ A helper class which symbols a character from a font file
 ### Methods
 
 
-#### txAdsi
+#### getxAdvance
 Getter for the xAdvance attribute
 > ##### Return value
 > The xAdvance
 
-#### tsrzY
+#### getsizeY
 Getter for the sizeY attribute
 > ##### Return value
 > The sizeY
 
-#### tsrzX
+#### getsizeX
 Getter for the sizeX attribute
 > ##### Return value
 > The sizeX
 
-#### tOst
+#### getyOffset
 Getter for the yOffset attribute
 > ##### Return value
 > The yOffset
 
-#### txOst
+#### getxOffset
 Getter for the xOffset attribute
 > ##### Return value
 > The xOffset
 
-#### tTxtd
+#### getyTextureCoord
 Getter for the yTextureCoord attribute
 > ##### Return value
 > The yTextureCoord
 
-#### txTxtd
+#### getxTextureCoord
 Getter for the xTextureCoord attribute
 > ##### Return value
 > The xTextureCoord
 
-#### tD
+#### getID
 Getter for the ID attribute
 > ##### Return value
 > The ID
@@ -86,42 +86,42 @@ This class is used to represent one font on the screen. It handles the render ca
 ### Methods
 
 
-#### ssit:txAdsi
+#### Character.getxAdvance
 Getter for the xAdvance attribute
 > ##### Return value
 > The xAdvance
 
-#### ssit:tsrzY
+#### Character.getsizeY
 Getter for the sizeY attribute
 > ##### Return value
 > The sizeY
 
-#### ssit:tsrzX
+#### Character.getsizeX
 Getter for the sizeX attribute
 > ##### Return value
 > The sizeX
 
-#### ssit:tOst
+#### Character.getyOffset
 Getter for the yOffset attribute
 > ##### Return value
 > The yOffset
 
-#### ssit:txOst
+#### Character.getxOffset
 Getter for the xOffset attribute
 > ##### Return value
 > The xOffset
 
-#### ssit:tTxtd
+#### Character.getyTextureCoord
 Getter for the yTextureCoord attribute
 > ##### Return value
 > The yTextureCoord
 
-#### ssit:txTxtd
+#### Character.getxTextureCoord
 Getter for the xTextureCoord attribute
 > ##### Return value
 > The xTextureCoord
 
-#### ssit:tD
+#### Character.getID
 Getter for the ID attribute
 > ##### Return value
 > The ID
@@ -157,7 +157,7 @@ A constructor that creates a character instance with its specified attributes
 #### Constructor
 Default constructor.
 
-#### dAFts
+#### RenderAllFonts
 This call renders every font stored in the "fonts" vector
 
 #### AddTxt(std::ssrinstrst:tst:tr:rris:srsirrdtstd:isntsrtsst:tst:tr:rris:srsirrdtstd:sistst:tst:tr:rris:srsirrdtst:r)
@@ -193,7 +193,7 @@ The singleton getter of this class. This call is used to get the fonthandler use
 > ##### Return value
 > A pointer to the FontHandler used to render texts in this font-shader combination
 
-#### Drss
+#### Dispose
 The deconstructor of this class deletes all text components since they are not valid without their renderer
 
 ## GUI.Text
@@ -213,10 +213,10 @@ The constructor of this class. You need to pass the string you want to get rende
     The font handler that creates this text element
 
 
-#### Drss
+#### Dispose
 The deconstructor for this class. Destroys a text component.
 
-#### nLssTs(ENGNE:G:Txtst:tr:rris:sst*st:tr:rris:srirtDid)
+#### op_LessThan(ENGINE.GUI.Text!System.Runtime.CompilerServices.IsConst*!System.Runtime.CompilerServices.IsImplicitlyDereferenced)
 This operator is used to order the text elements by their depth. The text instance with the smaller depth value wins this comparison.
 > ##### Parameters
 > **b:** 
@@ -225,7 +225,7 @@ This operator is used to order the text elements by their depth. The text instan
 > ##### Return value
 > True, if the left text element has a smaller depth value. Else false
 
-#### tTxtsrz(st:r)
+#### SetTextsize(System.Single)
 Note that the pixel size can vary from screen to screen
 This sets the textsize using pixels.
 > ##### Parameters
@@ -233,19 +233,19 @@ This sets the textsize using pixels.
     The new text size
 
 
-#### GtDt
+#### GetDepth
 This returns the current depth for this item (See also SetDepth for more detail).
 > ##### Return value
 > returns the current depth
 
-#### tDt(st:r)
+#### SetDepth(System.Single)
 The depth of this component is used to move a text before or behind another GUI item.
 > ##### Parameters
 > **val:** 
     The new depth for this instance
 
 
-#### Gttr
+#### GetString
 This methode returns the string represented by this class
 > ##### Return value
 > The string used in this class
@@ -274,7 +274,7 @@ The X value of this rect
 ### Methods
 
 
-#### Msit(st:t32st:t32)
+#### MouseInRect(System.Int32,System.Int32)
 Note that the mouse position has to be in the right coordinate system. (See toPixels() and fromPixels())
 Returns true if the specified mouse position is inside the rect.
 > ##### Parameters
@@ -287,7 +287,7 @@ Returns true if the specified mouse position is inside the rect.
 > ##### Return value
 > True if the passed mouse position is inside the rect, else false.
 
-#### Msit(:i0x2st:r0x0)
+#### MouseInRect(glm.vec<0x2,System.Single,0x0>)
 Note that the mouse position has to be in the right coordinate system. (See toPixels() and fromPixels())
 Returns true if the specified mouse position is inside the rect.
 > ##### Parameters
@@ -297,10 +297,10 @@ Returns true if the specified mouse position is inside the rect.
 > ##### Return value
 > True if the passed mouse position is inside the rect, else false.
 
-#### Prxs
+#### fromPixels
 Converts this rect from Pixel-Coordinats into Screen-Coordinats based on the current display dimensions
 
-#### tPrxs
+#### toPixels
 Converts this rect from Screen-Coordinats into Pixel-Coordinats based on the current display dimensions
 
 #### Constructor
@@ -346,13 +346,13 @@ This class is a wrapper for using textures. The implementation supports only "*.
 ### Methods
 
 
-#### n:rd
+#### _unbind
 Used to unbind the texture. This call is automated when the BIND(...) macro was used to bind this texture.
 
-#### n:rd
+#### _bind
 Used to bind the texture (using the BIND(...) macro defined in the AutoUnbind header.
 
-#### tAitrstrt(st:t32)
+#### SetActivationSlot(System.UInt32)
 This method sets the slot where the texture is bound to. Valid input-range: GL_TEXTUREi, where i ranges from 0 to (GL_MAX_COMBINED_TEXTURE_IMAGE_UNITS - 1)
 > ##### Parameters
 > **value:** 
@@ -375,7 +375,7 @@ Note that neither the Model nor the Shader can be used without this class and ge
 ### Methods
 
 
-#### d
+#### Render
 This function renders the model using the specified shader to the current context.
 
 #### Constructor
@@ -395,10 +395,10 @@ This class is a wrapper for using the scopewatch. The essential idea is to have 
 ### Methods
 
 
-#### n:rd
+#### _unbind
 The method used to unbind this object. Has to be implemented!
 
-#### n:rd
+#### _bind
 The method used to bind this object. Has to be implemented!
 
 ## GameObject
@@ -414,31 +414,31 @@ The Transform component is assigned to each GameObject to store position scale a
 ### Methods
 
 
-#### Addrd(ENGNE:GsO:jit*)
+#### AddChild(ENGINE.GameObject*)
 Adds a child to this gameObject
 > ##### Parameters
 > **obj:** 
     The new child
 
 
-#### tPst(ENGNE:GsO:jit*)
+#### SetParent(ENGINE.GameObject*)
 Sets the parent for this gameObject
 > ##### Parameters
 > **obj:** 
     the parent for this object
 
 
-#### Gtrds
+#### GetChilds
 This returns a list of all child gameobjects that are assigned to this gameObject.
 > ##### Return value
 > A list of all childs, or an empty list
 
-#### GtPst
+#### GetParent
 This function returns the parent if existing. If not existing, this returns nullptr.
 > ##### Return value
 > The parent gameObject if existing, else nullptr
 
-#### Addt(ENGNE:t*)
+#### AddComponent(ENGINE.Component*)
 This method is used to assign a component to the GameObject. Note that you have to create a lasting component (using the 'new' macro).
 > ##### Parameters
 > **comp:** 
@@ -481,22 +481,22 @@ The position of the Transform and the corresponding GameObject
 ### Methods
 
 
-#### GtPsMstrx
+#### GetPosMatrix
 This method returns a matrix that positions the object using this Transform
 > ##### Return value
 > The position matrix
 
-#### GttstrMstrx
+#### GetRotationMatrix
 This method returns a matrix that rotates the object using this Transform
 > ##### Return value
 > The rotation matrix
 
-#### GtisMstrx
+#### GetScaleMatrix
 This method returns a matrix that scales the object using this Transform
 > ##### Return value
 > The scale matrix
 
-#### GtMdMstrx
+#### GetModelMatrix
 This method returns a model matrix for this transform object. Therefore the position matrix the rotation matrix and the scale matrix is multiplied. The parent transform is used to calculate this matrix (if and only if existing).
 > ##### Return value
 > Model matrix (with parent transform)
@@ -522,25 +522,25 @@ This class is abstract and has to be inherited. It provides the standard functio
 ### Methods
 
 
-#### Dst
+#### Destroy
 This function is called when the component gets destroyed.
 
-#### d
+#### Render
 This function is called to render the scene (once a frame). Is called AFTER LateUpdate().
 
-#### Lstdst
+#### LateUpdate
 This function is called each frame to update the component (and/or scene). Is called AFTER Update().
 
-#### dst
+#### Update
 This function is called each frame to update the component (and/or scene). Is called as first update function each frame.
 
-#### tst
+#### Start
 This function is called in the following frame after the component was created Is called AFTER Awake().
 
-#### Awsk
+#### Awake
 This function is called in the following frame after the component was created. Is called BEFORE Start().
 
-#### tMsPsrtr(st:t32st:t32)
+#### SetMousePosition(System.Int32,System.Int32)
 Sets the mouse position relative to the window. Note that the mouse position can be set when the mouse is not showing.
 > ##### Parameters
 > **x:** 
@@ -550,7 +550,7 @@ Sets the mouse position relative to the window. Note that the mouse position can
     The target mouse position on the Y-Axis in pixel.
 
 
-#### wMs(st:s)
+#### ShowMouse(System.Boolean)
 Can be used to en-/disable the mouse pointer while the mouse is hovering over the window opened by the Game-Engine.
 > ##### Parameters
 > **showMouse:** 
@@ -566,22 +566,22 @@ Creates a new gameObject with a specified name. This GameObject is introduced to
 > ##### Return value
 > A pointer to the empty gameObject with the name.
 
-#### ststrst
+#### Instantiate
 Creates a new gameObject with name "". This GameObject is introduced to the current scene.
 > ##### Return value
 > A pointer to the empty gameObject.
 
-#### GttGsO:jit
+#### GetCurrentGameObject
 Returns a pointer to the gameObject the component is running on/connected to.
 > ##### Return value
 > A pointer to the gameObject.
 
-#### Gttss
+#### GetCurrentCamera
 Returns a pointer to the current scene camera. Usefull e.g. to update the cameras location or rotation.
 > ##### Return value
 > A pointer to the current/active camera.
 
-#### Gtti
+#### GetCurrentScene
 Returns a handle to the active scene (to access their functionalities).
 > ##### Return value
 > A pointer to the active/current scene.
