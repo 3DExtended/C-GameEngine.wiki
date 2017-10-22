@@ -160,7 +160,7 @@ Default constructor.
 #### RenderAllFonts
 This call renders every font stored in the "fonts" vector
 
-#### AddText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>,System.Single)
+#### GUI.FontHandler.AddTextstd::string)
 This method creates a new text by specifying a std::string and the depth of the text.
 > ##### Parameters
 > **str:** 
@@ -172,7 +172,7 @@ This method creates a new text by specifying a std::string and the depth of the 
 > ##### Return value
 > The Text handler for that str and font-shader combination symbolized with this class
 
-#### AddText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
+#### GUI.FontHandler.AddTextstd::string)
 This method creates a new text by specifying a std::string.
 > ##### Parameters
 > **str:** 
@@ -181,7 +181,7 @@ This method creates a new text by specifying a std::string.
 > ##### Return value
 > The Text handler for that str and font-shader combination symbolized with this class
 
-#### GetFontHandler(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>!System.Runtime.CompilerServices.IsConst,std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>!System.Runtime.CompilerServices.IsConst)
+#### GUI.FontHandler.GetFontHandlerstd::string)
 The singleton getter of this class. This call is used to get the fonthandler used for a specified font (by fontfiles and shader)
 > ##### Parameters
 > **pathToFontFiles:** 
@@ -250,7 +250,7 @@ This methode returns the string represented by this class
 > ##### Return value
 > The string used in this class
 
-#### AppendText(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
+#### GUI.Text.AppendTextstd::string)
 This methods adds a string ("appendText") to the string of this class-instance
 > ##### Parameters
 > **appendText:** 
@@ -557,7 +557,7 @@ Can be used to en-/disable the mouse pointer while the mouse is hovering over th
     If true the mouse is shown, if false it is not.
 
 
-#### Instantiate(std.basic_string<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte,std.char_traits{System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte},std.allocator<System.SByte!System.Runtime.CompilerServices.IsSignUnspecifiedByte>>)
+#### Component.Instantiatestd::string)
 Creates a new gameObject with a specified name. This GameObject is introduced to the current scene.
 > ##### Parameters
 > **name:** 
